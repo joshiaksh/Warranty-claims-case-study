@@ -1,0 +1,41 @@
+﻿claim_date,vehicle_model,claim_type,part_category,claim_count,claim_cost,service_centre,region,city,part_number
+1/1/22,R1T,Powertrain,Battery,15,23000,A,Michigan,Plymouth,p01
+2/1/22,R1T,Electrical,Wiring,10,8000,A,California,Irvine,p02
+3/1/22,R1T,Electrical,Inverter,9,9500,A,California,Irvine,p03
+4/1/22,R1S,Suspension,Shock Absorber,12,7200,A,California,LA,p04
+5/1/22,R1S,Powertrain,Battery,18,27500,A,Michigan,Plymouth,p01
+6/1/22,R1T,Electrical,Inverter,11,9100,B,Michigan,Plymouth,p03
+7/1/22,R1S,HVAC,Compressor,8,4000,B,Michigan,Plymouth,p05
+8/1/22,R1T,Suspension,Control Arm,14,7800,B,Michigan,Ann Arbor,p06
+9/1/22,R1T,Powertrain,Battery,16,25000,B,Michigan,Ann Arbor,p01
+10/1/22,R1S,Electrical,Wiring,9,7600,A,Michigan,Ann Arbor,p02
+11/1/22,R1T,HVAC,Blower Motor,7,3200,A,California,LA,p06
+12/1/22,R1S,Suspension,Shock Absorber,10,6800,A,California,LA,p04
+1/1/23,R1T,Electrical,Inverter,13,10000,D,California,LA,p03
+2/1/23,R1S,Powertrain,Battery,20,30000,D,California,Irvine,p01
+3/1/23,R1T,Powertrain,Transmission,6,8500,D,Michigan,Plymouth,p07
+4/1/23,R1S,Electrical,Wiring,11,8900,E,Michigan,Plymouth,p02
+5/1/23,R1S,HVAC,Evaporator,8,4100,E,Michigan,Ann Arbor,p08
+6/1/23,R1T,Suspension,Control Arm,10,7500,C,Michigan,Plymouth,p06
+7/1/23,R1T,Electrical,Inverter,12,9500,C,California,Irvine,p03
+8/1/23,R1S,Powertrain,Battery,19,29000,C,Michigan,Plymouth,p01
+9/1/23,R1T,Powertrain,Battery,15,23000,A,Michigan,Plymouth,p01
+10/1/23,R1T,Electrical,Wiring,10,8000,A,Michigan,Plymouth,p02
+11/1/23,R1T,Electrical,Inverter,9,9500,B,Michigan,Ann Arbor,p03
+12/1/23,R1S,Suspension,Shock Absorber,12,7200,B,Michigan,Plymouth,p04
+1/1/24,R1S,Powertrain,Battery,18,12889,B,California,Irvine,p01
+2/1/24,R1T,Electrical,Inverter,11,82922,B,Michigan,Plymouth,p03
+3/1/24,R1S,HVAC,Compressor,8,4000,C,Michigan,Plymouth,p05
+4/1/24,R1T,Software,Software,9,2000,C,California,Irvine,p09
+5/1/24,R1T,HVAC,Blower Motor,7,9887,A,California,LA,p06
+6/1/24,R1T,Suspension,Shock Absorber,10,6800,A,California,LA,p04
+7/1/24,R1T,Electrical,Inverter,13,6722,D,California,LA,p03
+8/1/24,R1T,Powertrain,Battery,20,30000,D,California,Irvine,p01
+9/1/24,R1S,Powertrain,Transmission,6,5551,D,Michigan,Plymouth,p07
+10/1/24,R1T,Electrical,Wiring,11,8900,E,Michigan,Plymouth,p02
+11/1/24,R1T,HVAC,Evaporator,8,4100,E,Michigan,Ann Arbor,p08
+12/1/24,R1S,Suspension,Control Arm,10,7500,C,Michigan,Plymouth,p06
+1/1/25,R1T,Electrical,Inverter,12,8675,C,California,Irvine,p03
+2/1/25,R1S,Powertrain,Battery,19,29000,C,Michigan,Plymouth,p01
+3/1/25,R1T,Powertrain,Battery,15,23000,A,Michigan,Plymouth,p01
+4/1/25,R1S,Electrical,Wiring,10,2122,A,Michigan,Plymouth,p02
